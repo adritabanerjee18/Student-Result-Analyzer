@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Result Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<h1>🎓 Student Result Analyzer</h1>
+<div class="container">
+    <label>Select Number of Subjects:</label>
+    <select id="subjectCount" onchange="generateInputs()">
+        <option value="">--Select--</option>
+        <option value="3">3 Subjects</option>
+        <option value="4">4 Subjects</option>
+        <option value="5">5 Subjects</option>
+        <option value="6">6 Subjects</option>
+    </select>
+    <div id="inputs"></div>
+    <button onclick="calculate()">Calculate Result</button>
+    <div id="result"></div>
+    <canvas id="chart"></canvas>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
